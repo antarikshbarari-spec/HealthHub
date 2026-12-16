@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environments and Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Local datasets and generated model artifacts
+*.csv
+*.pkl
+*.joblib
+*.keras
+*.h5
+*.weights
+*.weights.h5
